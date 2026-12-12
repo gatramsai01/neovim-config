@@ -2,6 +2,7 @@ local servers = {
 	"lua_ls",
 	-- "cssls",
 	"gopls",
+	"terraformls",
 	-- "html",
 	-- "ts_ls",
 	-- "eslint",
